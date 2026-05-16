@@ -1,0 +1,10 @@
+# VoiceClone
+__pycache__/
+*.pyc
+models/
+data/
+processed/
+*.log
+*.wav
+*.mp3
+*.pkl
